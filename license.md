@@ -25,7 +25,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/N8JdP8lj8tKsDjLIm">
+  <a href="https://share.google/OwCsWnCgFuHG5p0zv">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-4527A0?style=for-the-badge&logo=google&labelColor=1A1A2E&color=B388FF" alt="Open the Guide" />
   </a>
 </div>
@@ -186,7 +186,7 @@ Add WebGL rendering.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/N8JdP8lj8tKsDjLIm">
+  <a href="https://share.google/OwCsWnCgFuHG5p0zv">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-4527A0?style=for-the-badge&logo=google&labelColor=1A1A2E&color=B388FF" alt="Start the Guide" />
   </a>
 </div>
@@ -307,7 +307,7 @@ Yes — great for teaching.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/N8JdP8lj8tKsDjLIm">
+  <a href="https://share.google/OwCsWnCgFuHG5p0zv">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-4527A0?style=for-the-badge&logo=google&labelColor=1A1A2E&color=B388FF" alt="Open the Guide" />
   </a>
 </div>
